@@ -5183,9 +5183,6 @@ for specifics on using Slurm.</p>
 <p>Assuming no large changes are needed, we then plan to move all of Michael's nodes into michael-ng before UCL Christmas
 closing on afternoon of 23 Dec (ideally we will complete the move the week of 14 December).</p>
 </li>
-</ul>
-<h4 id="latest-on-michael">Latest on Michael<a class="headerlink" href="#latest-on-michael" title="Permanent link">§</a></h4>
-<ul>
 <li>
 <p>2026-11-25 13:00 - <strong>RHEL9 section of Michael is available</strong></p>
 <p>You should be able to log in to <code>michael-ng.rc.ucl.ac.uk</code> or to a specific login node with <code>login21.michael-ng.rc.ucl.ac.uk</code>
@@ -5261,6 +5258,32 @@ for specifics on using Slurm.</p>
 <p>Please give us feedback on what is or isn't working in the new environment and if any software you rely on is missing.</p>
 <p>Assuming no large changes are needed, we then plan to move all of Michael's nodes into michael-ng before UCL Christmas
 closing on afternoon of 23 Dec (ideally we will complete the move the week of 14 December).    </p>
+</li>
+</ul>
+<h4 id="latest-on-michael">Latest on Michael<a class="headerlink" href="#latest-on-michael" title="Permanent link">§</a></h4>
+<ul>
+<li>
+<p>2026-12-09 13:40 - <strong>Rest of Michael being migrated to Michael-ng on Tues 15 Dec</strong></p>
+<p>We are planning to migrate the second half of Michael's compute out of SGE and into Michael-ng and the Slurm environment on
+Tuesday 15 December.</p>
+<p>We will be draining jobs in the old half of Michael for 8am on Tuesday 15 December, so if they do not have time to complete
+before then, they will never be able to start.</p>
+<p>We will be adding those nodes to Michael-ng. Reimaging them can take some time, so they won't be available immediately the
+same day for running jobs, but will become so as they finish being upgraded. There may be a brief Slurm outage as we update
+the configuration.</p>
+<p>The old login nodes will be removed a few days after, so only the upgraded login nodes will be available. Eventually we will
+redirect the <code>michael.rc.ucl.ac.uk</code> address and <code>login01</code> and <code>login02</code> addresses to the same place as <code>michael-ng-rc.ucl.ac.uk</code>
+and <code>login21</code> and <code>login22</code> but there will be a transition period where you cannot use the <code>michael.rc.ucl.ac.uk</code> address to
+access the cluster and need to use <code>michael-ng.rc.ucl.ac.uk</code> only.</p>
+<p>If you have not looked at Michael-ng yet and are still using Michael, there is information at <a href="https://www.rc.ucl.ac.uk/docs/Clusters/Michael/#new-operating-system-and-scheduler">Michael new operating system and scheduler</a></p>
+<p><strong>UCL Christmas Closing</strong></p>
+<p>UCL will be closed from the afternoon of 23 December and we will be back on 4 January. There will be no response to tickets
+during this time and if anything breaks we will fix it when we are back.</p>
+<p><strong>Loss of external connectivity on 9 Jan</strong></p>
+<p>The UCL network modernisation work has been rescheduled to Saturday 9 January 2027. Everything running internal to Michael
+should be able to continue, but anything that needs to connect out will be unable to do so for at least part of the day, and
+you will be unable to log in during that time.</p>
+<p>These will be added to the <a href="https://www.rc.ucl.ac.uk/docs/Status_page/#latest-on-michael">Status page</a> and <a href="https://www.rc.ucl.ac.uk/docs/Planned_Outages/">Planned Outages</a>.</p>
 </li>
 </ul>
 <h3 id="thomas">Thomas<a class="headerlink" href="#thomas" title="Permanent link">§</a></h3>
