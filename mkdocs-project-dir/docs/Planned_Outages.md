@@ -4,6 +4,10 @@ layout: docs
 
 # Planned Outages
 
+!!! important "UCL Christmas Closing"
+    UCL will be closed from the afternoon of 23 December and we will be back on 4 January. There will be no response to 
+    tickets during this time and if there are any issues on the clusters we will fix them when we are back.
+
 The second Tuesday of every month is a maintenance day, when the following clusters should be considered at risk from 8:00AM: Myriad, Kathleen, Young, Michael, Aristotle and the Data Science Platform. We won’t necessarily perform maintenance every month, and notice by email will not always be given about maintenance day work that only puts services at risk.
 
 Full details of outages are emailed to the cluster-specific user lists. 
