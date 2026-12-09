@@ -141,7 +141,9 @@ You will be assigned a personal username and your SSH key pair will be
 used to log in. External users will have a username in the form
 `mmmxxxx` (where `xxxx` is a number) and UCL users will use their central username.
 
-You connect with ssh directly to:
+Until the Michael address has been redirected to Michael-ng, log in to `michael-ng.rc.ucl.ac.uk`. 
+
+After it has been redirected you can connect with ssh directly to:
 
 ```
 michael.rc.ucl.ac.uk
