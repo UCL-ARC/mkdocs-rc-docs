@@ -21,9 +21,9 @@ storage science and technology.
 
 ## New operating system and scheduler
 
-Half of Michael is currently updated to our new operating system (RHEL 9.6) and new scheduler, Slurm.
+On **Tuesday 15 December 2026** the second half of Michael will be upgraded to our new operating system (RHEL 9.6) and new scheduler, Slurm. At this point there will be no nodes left in the old SGE part, and the login nodes for that will be removed a few days later.
 
-Currently, the new portion of Michael (referred to as Michael-ng) can be accessed via `michael-ng.rc.ucl.ac.uk` which will log you onto an updated login node.
+The new portion of Michael (referred to as Michael-ng) can be accessed via `michael-ng.rc.ucl.ac.uk` which will log you onto an updated login node.
 
 Everyone who has run a job on Michael in 2026 will be able to log into Michael-ng. If anyone needs access who hasn't run a job in 2026, please email rc-support@ucl.ac.uk and we'll get you added. The filesystem is the same so your existing SSH key will continue to work on both halves.
 
@@ -78,13 +78,6 @@ You have been added to the accounts you have submitted jobs under in the last ye
 other accounts.
 
 The `budgets` command on Michael-ng will show you the accounts you are in.
-
-### Plan for remainder of upgrade
-
-Please give us feedback on what is or isn't working in the new environment and if any software you rely on is missing.
-
-Assuming no large changes are needed, we then plan to move all of Michael's nodes into michael-ng before UCL Christmas closing 
-on afternoon of 23 Dec (ideally we will complete the move the week of 14 December).
 
 
 ## Applying for an account
@@ -148,7 +141,9 @@ You will be assigned a personal username and your SSH key pair will be
 used to log in. External users will have a username in the form
 `mmmxxxx` (where `xxxx` is a number) and UCL users will use their central username.
 
-You connect with ssh directly to:
+Until the Michael address has been redirected to Michael-ng, log in to `michael-ng.rc.ucl.ac.uk`. 
+
+After it has been redirected you can connect with ssh directly to:
 
 ```
 michael.rc.ucl.ac.uk

@@ -4,6 +4,10 @@ layout: docs
 
 # Planned Outages
 
+!!! important "UCL Christmas Closing"
+    UCL will be closed from the afternoon of 23 December and we will be back on 4 January. There will be no response to 
+    tickets during this time and if there are any issues on the clusters we will fix them when we are back.
+
 The second Tuesday of every month is a maintenance day, when the following clusters should be considered at risk from 8:00AM: Myriad, Kathleen, Young, Michael, Aristotle and the Data Science Platform. We won’t necessarily perform maintenance every month, and notice by email will not always be given about maintenance day work that only puts services at risk.
 
 Full details of outages are emailed to the cluster-specific user lists. 
@@ -16,8 +20,9 @@ After an outage, the first day or two back should be considered 'at risk'; that 
 
 Date                | Service | Status | Reason 
 --------------------|---------|--------|--------
-11 December 2026 | Myriad, Kathleen | Planned | Rescheduled date. ACFS and RDSS being unmounted on Myriad and Kathleen from login and compute in preparation for network outage tomorrow (see next item). Jobs will have holds put on them that can be released if they are not using the ACFS or any other external resource. ACFS and RDSS will be made available again on Monday 14 Dec assuming all is well. 
-12 December 2026 | Myriad, Kathleen, Young, Michael | Planned | Rescheduled date. UCL network modernisation work will result in loss of external connectivity to clusters. Jobs running internal to the cluster and not using the ACFS (only available on Myriad and Kathleen) should be able to continue. Anything needing to connect out (including to license servers) will be unable to do so for at least part of the day. No login access to clusters when connectivity is down. 
+15 December 2026 | Michael | Planned | Rest of Michael's compute being migrated to Michael-ng. Jobs in the SGE part will be drained for 8am. A few days later, the old login nodes will also be removed. Use `michael-ng.rc.ucl.ac.uk` for the transition period until the `michael.rc.ucl.ac.uk` address has been repointed.
+8 January 2027 | Myriad, Kathleen | Planned | Rescheduled date. ACFS and RDSS being unmounted on Myriad and Kathleen from login and compute in preparation for network outage tomorrow (see next item). Jobs will have holds put on them that can be released if they are not using the ACFS or any other external resource. ACFS and RDSS will be made available again on Monday 11 Jan assuming all is well. 
+9 January 2027 | Myriad, Kathleen, Young, Michael | Planned | Rescheduled date. UCL network modernisation work will result in loss of external connectivity to clusters. Jobs running internal to the cluster and not using the ACFS (only available on Myriad and Kathleen) should be able to continue. Anything needing to connect out (including to license servers) will be unable to do so for at least part of the day. No login access to clusters when connectivity is down. 
 
 ## Previous Outages
 
