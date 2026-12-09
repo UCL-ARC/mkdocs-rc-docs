@@ -8,6 +8,10 @@ This documentation is maintained by the Research Computing team for the purpose
 of sharing information about our services, including user guides,
 service updates and account request and renewal support.
 
+!!! important "UCL Christmas Closing"
+    UCL will be closed from the afternoon of 23 December and we will be back on 4 January. There will be no response to 
+    tickets during this time and if there are any issues on the clusters we will fix them when we are back.
+
 ## Documentation
 
 General User Information:
