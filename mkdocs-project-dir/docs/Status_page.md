@@ -3549,6 +3549,16 @@ vasp/6.4.3-intel-oneapi-mpi/oneapi-2024.2.1  vasp/6.6.1-intel-oneapi-mpi/oneapi-
 
     These will be added to the [Status page](https://www.rc.ucl.ac.uk/docs/Status_page/#latest-on-michael) and [Planned Outages](https://www.rc.ucl.ac.uk/docs/Planned_Outages/).
 
+  - 2026-12-15 16:15 - **Migration to Michael-ng complete**
+
+    The migration of all nodes to Michael-ng was complete around 14:20 today. The old login nodes and `michael.rc.ucl.ac.uk`
+    address will be unavailable in a few days and at some point after Christmas will be redirected to the new login nodes.
+    Please use the `michael-ng.rc.ucl.ac.uk` address in the meantime.
+
+    Our user documentation was temporarily inaccessible from outside UCL earlier this week but is back. (If at any point our
+    user documentation is not loading, you can also find it at https://github-pages.arc.ucl.ac.uk/mkdocs-rc-docs/ - bookmark
+    in advance!)
+
 
 ### Thomas
 
