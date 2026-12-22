@@ -2,9 +2,7 @@
 
 !!! note
 
-    This component of the Myriad service is currently in limited pilot.
-    
-    As a pilot service, details are subject to change.
+    This pilot service was discontinued on 2026-12-21.
 
 Open OnDemand (OOD) is a setup that allows you to connect to, and use, an existing HPC cluster via a web browser.
 
